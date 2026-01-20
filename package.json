@@ -1,0 +1,13 @@
+{
+    "name": "movie-ticketing",
+    "version": "1.0.0",
+    "description": "Movie Ticketing App Monorepo",
+    "scripts": {
+        "start": "concurrently \"npm run start --prefix server\" \"npm run start --prefix client\"",
+        "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+        "install-all": "npm install && npm install --prefix client && npm install --prefix server"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
